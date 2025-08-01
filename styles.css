@@ -1,0 +1,119 @@
+/*Make sure all page backgrounds are white*/
+body { font-family:Georgia, Times New Roman, Times, serif; font-size: 11pt; align:justify; background-color: white }
+/* =============================================== */
+/* Main Page, Indexes */
+
+/*Main Page Headings (New, Recent, etc)*/
+.MainPageHeading { font-size: 18pt; color: rgb(0,0,255); font-family: Arial; font-weight: 900; font-style:italic } 
+.HalalHeadings { color: rgb(128,0,0); font-family: tahoma; font-size: 18pt}
+
+/*Author style*/
+.Byline { font-family: Verdana, MS Sans Serif; color: rgb(0,128,64); font-weight: bold; font-size:9pt}
+
+/*Description style on indexes*/
+.Description { font-family: Verdana; color:"#001F90"; font-size: 8pt}
+
+/*Regular Links on all indexes*/
+A:link {color:"#0000FF"; font-family: Tahoma, Arial, MS Sans Serif; font-weight: bold; font-size: 9pt} 
+A:visited { color: rgb(0,128,255); font-family: Tahoma, Arial, MS Sans Serif; font-weight: bold; font-size: 9pt } 
+A:hover {color:"#FF0000"; font-family: Tahoma, Arial, MS Sans Serif; font-weight: bold; font-size: 9pt}
+/* ----------------------------------------------- */
+
+
+/* =============================================== */
+/* Navigation Bar */
+
+/*Date*/
+.DateText {  font-family: Tahoma, Verdana, Arial, MS Sans Serif; font-size: 8pt; color: white }
+
+/*Styles for section links*/
+.TotalNavBar { color: FFFFFF; font-size: 9pt; font-family: Tahoma, Arial, MS Sans Serif }
+.NavBar:link {color:FFFFFF; text-decoration:none; font-weight: normal; font-size: 10pt}
+.NavBar:visited {color:FFFFFF; text-decoration:none; font-weight: normal; font-size: 10pt}
+.NavBar:hover {color:FFFFFF; text-decoration:underline; font-weight: normal; font-size: 10pt}
+
+/*Current Location style*/
+.Location { font-size: 8pt; color:FFFFFF; font-weight: bold; font-family: Tahoma }
+.loc:link { color: rgb(191,223,255); font-weight: normal; font-family: Tahoma; font-size: 8pt }
+.loc:visited {color:rgb(191,223,255); font-weight: normal; font-family:Tahoma; font-size: 8pt}
+.loc:hover {color:#FF0000; font-weight: normal; font-family:Tahoma; font-size: 8pt}
+/* ----------------------------------------------- */
+
+
+/* =============================================== */
+/* Styles in Articles */
+
+/*Author style in articles*/
+.ArticleByline { font-family: Verdana, MS Sans Serif; color: black; font-size: 10pt; font-weight: bold}
+
+/*Author style in articles where author is a link*/
+.ArticleByline2:link { font-family: Verdana, MS Sans Serif; color: black; font-size: 10pt; font-weight: bold }
+.ArticleByline2:visited { font-family: Verdana, MS Sans Serif; color: black; font-size: 10pt; font-weight: bold }
+.ArticleByline2:hover { font-family: Verdana, MS Sans Serif; color: black; font-size: 10pt; font-weight: bold }
+
+/*Date on Articles*/
+.ArticleDate { color: black; font-size: 8pt; font-family: Arial; text-transform: uppercase}
+
+/*Descriptions in Articles*/
+.ArticleDescription { color: #555555; font-family: Georgia, Times; font-size: 12pt }
+
+/*Anchor headings on top of some pages*/
+.Anchor:link { color: "#0000FF"; font-size: 10pt; font-weight: normal; font-family: Arial }
+.Anchor:visited { color: rgb(0,100,255); font-size: 10pt; font-weight: normal; font-family: Arial }
+.Anchor:hover { color: rgb(255,0,0); font-size: 10pt; font-weight: normal; font-family: Arial }
+
+/*Back to Top style*/
+.AnchorTop:link { color: "#0000FF"; font-size: 8pt; font-weight: normal; font-family: Arial }
+.AnchorTop:visited { color: "#0000FF"; font-size: 8pt; font-weight: normal; font-family: Arial }
+.AnchorTop:hover { color: "#ff0000"; font-size: 8pt; font-weight: normal; font-family: Arial }
+
+/*Unformatted links*/
+.Normal:link { color: "#0000FF"; font-size: 11pt; font-weight: normal; font-family: Georgia }
+.Normal:visited { color: rgb(0,100,255); font-size: 11pt; font-weight: normal; font-family: Georgia }
+.Normal:hover { color: "#ff0000"; font-size: 11pt; font-weight: normal; font-family: Georgia }
+
+/*Body of articles style*/
+.body { font-family: Georgia; font-size: 11pt; align:justify}
+
+/*Titles in articles*/
+.Title { font-size: 24pt; color: FF8000; font-family: Times New Roman; font-weight: normal }
+.NewsTitle { font-size: 20pt; color: FF8000; font-family: Times New Roman; font-weight: bold
+}
+
+/*Highlited text (in side tables)*/
+.Highlite { font-size: 13pt; color: rgb(128,0,0); font-family: Times New Roman; font-weight: bold; margin-left: 5px }
+
+/*Style for highlite table*/
+.HighliteBox { background-color: rgb(255,255,207) }
+
+/*SubTitle*/
+.SubTitle { font-size: 18pt; color: #FF0000; font-family: Times New Roman }
+
+/*Subheadings 1,2*/
+.SubHead1 { font-size: 15pt; color: #800000; font-weight: bold; font-family: Times New Roman }
+.SubHead2 { color: #008080; font-weight: bold; font-family: Times New Roman; font-size:13pt }
+/* ----------------------------------------------- */
+
+
+/* =============================================== */
+/* Styles in Audio */
+
+/*Audio Links*/
+.Aud:link {A:link {color:"#0000FF"; font-family: Tahoma, Arial, MS Sans Serif; font-weight: bold; font-size: 9pt} 
+.Aud:visited { color: rgb(0,128,255); font-family: Tahoma, Arial, MS Sans Serif; font-weight: bold; font-size: 9pt } 
+.Aud:hover {color:"#FF0000"; font-family: Tahoma, Arial, MS Sans Serif; font-weight: bold; font-size: 9pt}
+
+/*Download Links*/
+.AudLoad:link { color: "#0000FF"; font-size: 8pt; font-weight: normal; font-family: Arial }
+.AudLoad:visited { color: rgb(0,128,255); font-size: 8pt; font-weight: normal; font-family: Arial }
+.AudLoad:hover { color: "#ff0000"; font-size: 8pt; font-weight: normal; font-family: Arial }
+
+/*Audio length style*/
+.AudLength { font-family: Arial; color: red; font-size: 8pt }
+
+/*Speaker style*/
+.AudSpeaker { font-family: Times New Roman; font-size: 12pt; font-style: italic; color: #FF0000; font-weight: bold }
+
+/*Audio Description Style*/
+.AudDesc {font-family: Arial; color: black; font-size: 9pt }
+/* ----------------------------------------------- */
